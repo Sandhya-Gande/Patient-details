@@ -1,0 +1,59 @@
+.card{
+
+background:white;
+
+border-radius:18px;
+
+padding:25px;
+
+margin-bottom:25px;
+
+}
+
+
+
+.diagnostic table{
+
+width:100%;
+
+border-collapse:collapse;
+
+margin-top:20px;
+
+}
+
+
+
+.diagnostic th{
+
+background:#f5f6fa;
+
+padding:15px;
+
+text-align:left;
+
+}
+
+
+
+.diagnostic td{
+
+padding:15px;
+
+border-bottom:1px solid #eee;
+
+}
+
+
+
+.status{
+
+background:#ffe6a8;
+
+padding:6px 14px;
+
+border-radius:20px;
+
+font-size:13px;
+
+}

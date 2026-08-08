@@ -1,0 +1,39 @@
+.vital-card{
+
+padding:20px;
+
+border-radius:15px;
+
+background:#f6f8ff;
+
+}
+
+
+.icon{
+
+font-size:35px;
+
+margin-bottom:15px;
+
+}
+
+
+.vital-card h4{
+
+color:#555;
+
+}
+
+
+.vital-card h2{
+
+margin:10px 0;
+
+}
+
+
+.vital-card p{
+
+color:#777;
+
+}

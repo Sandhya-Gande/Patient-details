@@ -1,0 +1,34 @@
+.lab ul{
+
+list-style:none;
+
+padding:0;
+
+}
+
+
+
+.lab li{
+
+display:flex;
+
+justify-content:space-between;
+
+padding:15px;
+
+border-bottom:1px solid #eee;
+
+}
+
+
+.lab button{
+
+border:none;
+
+background:none;
+
+font-size:20px;
+
+cursor:pointer;
+
+}
